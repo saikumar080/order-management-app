@@ -10,12 +10,12 @@ db.serialize(() => {
   )`);
 
   db.run(`CREATE TABLE IF NOT EXISTS orders (
-    id TEXT PRIMARY KEY,
-    buyerName TEXT,
-    productName TEXT,
-    quantity INTEGER,
-    address TEXT,
-    status TEXT
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    buyerName TEXT NOT NULL,
+    productName TEXT NOT NULL,
+    quantity INTEGER NOT NULL,
+    address TEXT NOT NULL,
+    status TEXT NOT NULL
   )`);
 });
 
